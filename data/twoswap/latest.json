@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:07:18+00:00",
+ "generated_at": "2026-12-14T20:55:25+00:00",
  "channel": {
   "id": "UCiNLr9wX35KksK77mrQgxiw",
   "handle": "@twoswap",
@@ -8,7 +8,7 @@
   "created": "2017-01-25T01:56:04Z",
   "subscribers": 380000,
   "subscribers_hidden": false,
-  "views": 21425657,
+  "views": 21478183,
   "video_count": 11
  },
  "videos": [
@@ -17,8 +17,8 @@
    "title": "Claimeven - Connect 4 Strategy",
    "published": "2023-10-02T18:30:08Z",
    "duration": 643,
-   "views": 463454,
-   "likes": 14867,
+   "views": 463561,
+   "likes": 14869,
    "comments": 305,
    "thumb": "https://i.ytimg.com/vi/mNj6Z5CbUB0/mqdefault.jpg",
    "was_live": true,
@@ -52,7 +52,7 @@
    "title": "Beating Connect 4 with Brute Force",
    "published": "2024-07-19T04:05:40Z",
    "duration": 651,
-   "views": 267460,
+   "views": 267512,
    "likes": 9768,
    "comments": 267,
    "thumb": "https://i.ytimg.com/vi/i9pBeuBeupY/mqdefault.jpg",
@@ -87,8 +87,8 @@
    "title": "༄ GRAVITY BASINS ࿐",
    "published": "2024-08-02T20:00:06Z",
    "duration": 375,
-   "views": 991238,
-   "likes": 48680,
+   "views": 992336,
+   "likes": 48688,
    "comments": 1791,
    "thumb": "https://i.ytimg.com/vi/LavXSS5Xtbg/mqdefault.jpg",
    "was_live": true,
@@ -100,9 +100,9 @@
    "title": "Mandelbrot's Evil Twin",
    "published": "2024-11-28T02:39:32Z",
    "duration": 467,
-   "views": 2441844,
-   "likes": 101978,
-   "comments": 4555,
+   "views": 2443710,
+   "likes": 101989,
+   "comments": 4554,
    "thumb": "https://i.ytimg.com/vi/Ed1gsyxxwM0/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
@@ -135,8 +135,8 @@
    "title": "What is PLUS times PLUS?",
    "published": "2025-03-23T03:30:06Z",
    "duration": 1708,
-   "views": 2277651,
-   "likes": 86661,
+   "views": 2278964,
+   "likes": 86674,
    "comments": 5297,
    "thumb": "https://i.ytimg.com/vi/RcVA8Nj6HEo/mqdefault.jpg",
    "was_live": true,
@@ -170,9 +170,9 @@
    "title": "Double Pendulums are Chaoticn't",
    "published": "2025-07-11T17:44:21Z",
    "duration": 538,
-   "views": 4867794,
-   "likes": 199029,
-   "comments": 7737,
+   "views": 4893909,
+   "likes": 199208,
+   "comments": 7739,
    "thumb": "https://i.ytimg.com/vi/dtjb2OhEQcU/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
@@ -205,9 +205,9 @@
    "title": "I Solved Klotski",
    "published": "2025-08-22T15:45:25Z",
    "duration": 740,
-   "views": 2100702,
-   "likes": 124018,
-   "comments": 5743,
+   "views": 2101813,
+   "likes": 124025,
+   "comments": 5740,
    "thumb": "https://i.ytimg.com/vi/YGLNyHd2w10/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
@@ -240,8 +240,8 @@
    "title": "Mystery of the Quintic",
    "published": "2025-11-25T23:32:22Z",
    "duration": 1621,
-   "views": 863597,
-   "likes": 41660,
+   "views": 864248,
+   "likes": 41667,
    "comments": 3846,
    "thumb": "https://i.ytimg.com/vi/9HIy5dJE-zQ/mqdefault.jpg",
    "was_live": false,
@@ -275,9 +275,9 @@
    "title": "I Solved Connect 4",
    "published": "2026-04-08T14:19:36Z",
    "duration": 1136,
-   "views": 1761699,
-   "likes": 75653,
-   "comments": 3103,
+   "views": 1762358,
+   "likes": 75664,
+   "comments": 3102,
    "thumb": "https://i.ytimg.com/vi/KaljD3Q3ct0/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
@@ -310,9 +310,9 @@
    "title": "i’m so bad at billiards that i ended up in the hyperbolic plane",
    "published": "2026-09-20T07:55:46Z",
    "duration": 683,
-   "views": 4989991,
-   "likes": 119475,
-   "comments": 6437,
+   "views": 5005861,
+   "likes": 119736,
+   "comments": 6442,
    "thumb": "https://i.ytimg.com/vi/kL9BTbIGxLg/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
@@ -345,35 +345,35 @@
    "title": "don't flip, algebra inside",
    "published": "2026-11-10T23:46:06Z",
    "duration": 754,
-   "views": 409729,
-   "likes": 14552,
-   "comments": 1499,
+   "views": 411796,
+   "likes": 14588,
+   "comments": 1503,
    "thumb": "https://i.ytimg.com/vi/-k-Dnw0F3kc/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
     {
      "author": "@RybbSyfxuh",
      "text": "I feel like TheGrayCuber was put in charge of naming.",
-     "likes": 2658,
+     "likes": 2668,
      "replies": 18,
      "published": "2026-11-11T00:05:00Z"
     },
     {
      "author": "@nerdboy628",
      "text": "The sound design on this is INSANE",
-     "likes": 1844,
+     "likes": 1849,
      "replies": 41,
      "published": "2026-11-10T23:56:50Z"
     },
     {
      "author": "@SanityInAnAmazonBox",
      "text": "AND THE GRAY CUBER?? HOLAY COLLAABBBBBBBB BBB",
-     "likes": 1424,
+     "likes": 1427,
      "replies": 2,
      "published": "2026-11-10T23:47:05Z"
     }
    ],
-   "comments_checked": "2026-12-13"
+   "comments_checked": "2026-12-14"
   }
  ]
 }
