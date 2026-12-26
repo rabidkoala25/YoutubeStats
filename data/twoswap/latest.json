@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:32:56+00:00",
+ "generated_at": "2026-12-26T10:59:25+00:00",
  "channel": {
   "id": "UCiNLr9wX35KksK77mrQgxiw",
   "handle": "@twoswap",
@@ -8,7 +8,7 @@
   "created": "2017-01-25T01:56:04Z",
   "subscribers": 382000,
   "subscribers_hidden": false,
-  "views": 21116739,
+  "views": 21192826,
   "video_count": 9
  },
  "videos": [
@@ -17,8 +17,8 @@
    "title": "༄ GRAVITY BASINS ࿐",
    "published": "2024-08-02T20:00:06Z",
    "duration": 375,
-   "views": 1000652,
-   "likes": 48755,
+   "views": 1001787,
+   "likes": 48764,
    "comments": 1792,
    "thumb": "https://i.ytimg.com/vi/LavXSS5Xtbg/mqdefault.jpg",
    "was_live": true,
@@ -30,8 +30,8 @@
    "title": "Mandelbrot's Evil Twin",
    "published": "2024-11-28T02:39:32Z",
    "duration": 467,
-   "views": 2460007,
-   "likes": 102162,
+   "views": 2462114,
+   "likes": 102190,
    "comments": 4564,
    "thumb": "https://i.ytimg.com/vi/Ed1gsyxxwM0/mqdefault.jpg",
    "was_live": false,
@@ -65,9 +65,9 @@
    "title": "What is PLUS times PLUS?",
    "published": "2025-03-23T03:30:06Z",
    "duration": 1708,
-   "views": 2290703,
-   "likes": 86762,
-   "comments": 5304,
+   "views": 2292557,
+   "likes": 86779,
+   "comments": 5301,
    "thumb": "https://i.ytimg.com/vi/RcVA8Nj6HEo/mqdefault.jpg",
    "was_live": true,
    "top_comments": [
@@ -100,9 +100,9 @@
    "title": "Double Pendulums are Chaoticn't",
    "published": "2025-07-11T17:44:21Z",
    "duration": 538,
-   "views": 5083498,
-   "likes": 200459,
-   "comments": 7757,
+   "views": 5143246,
+   "likes": 200864,
+   "comments": 7764,
    "thumb": "https://i.ytimg.com/vi/dtjb2OhEQcU/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
@@ -135,8 +135,8 @@
    "title": "I Solved Klotski",
    "published": "2025-08-22T15:45:25Z",
    "duration": 740,
-   "views": 2110028,
-   "likes": 124084,
+   "views": 2111244,
+   "likes": 124088,
    "comments": 5743,
    "thumb": "https://i.ytimg.com/vi/YGLNyHd2w10/mqdefault.jpg",
    "was_live": false,
@@ -170,9 +170,9 @@
    "title": "Mystery of the Quintic",
    "published": "2025-11-25T23:32:22Z",
    "duration": 1621,
-   "views": 870422,
-   "likes": 41737,
-   "comments": 3847,
+   "views": 871020,
+   "likes": 41741,
+   "comments": 3845,
    "thumb": "https://i.ytimg.com/vi/9HIy5dJE-zQ/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
@@ -205,8 +205,8 @@
    "title": "I Solved Connect 4",
    "published": "2026-04-08T14:19:36Z",
    "duration": 1136,
-   "views": 1767883,
-   "likes": 75714,
+   "views": 1768491,
+   "likes": 75721,
    "comments": 3109,
    "thumb": "https://i.ytimg.com/vi/KaljD3Q3ct0/mqdefault.jpg",
    "was_live": false,
@@ -240,9 +240,9 @@
    "title": "i’m so bad at billiards that i ended up in the hyperbolic plane",
    "published": "2026-09-20T07:55:46Z",
    "duration": 683,
-   "views": 5141980,
-   "likes": 122186,
-   "comments": 6506,
+   "views": 5163441,
+   "likes": 122576,
+   "comments": 6513,
    "thumb": "https://i.ytimg.com/vi/kL9BTbIGxLg/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
@@ -275,23 +275,23 @@
    "title": "don't flip, algebra inside",
    "published": "2026-11-10T23:46:06Z",
    "duration": 754,
-   "views": 424815,
-   "likes": 14813,
-   "comments": 1536,
+   "views": 426455,
+   "likes": 14837,
+   "comments": 1537,
    "thumb": "https://i.ytimg.com/vi/-k-Dnw0F3kc/mqdefault.jpg",
    "was_live": false,
    "top_comments": [
     {
      "author": "@RybbSyfxuh",
      "text": "I feel like TheGrayCuber was put in charge of naming.",
-     "likes": 2721,
+     "likes": 2726,
      "replies": 20,
      "published": "2026-11-11T00:05:00Z"
     },
     {
      "author": "@nerdboy628",
      "text": "The sound design on this is INSANE",
-     "likes": 1873,
+     "likes": 1878,
      "replies": 42,
      "published": "2026-11-10T23:56:50Z"
     },
@@ -303,7 +303,7 @@
      "published": "2026-11-10T23:47:05Z"
     }
    ],
-   "comments_checked": "2026-12-25"
+   "comments_checked": "2026-12-26"
   }
  ]
 }
